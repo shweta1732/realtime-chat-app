@@ -1,0 +1,1 @@
+// Startup configuration for SignalR app
